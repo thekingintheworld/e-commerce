@@ -14,10 +14,10 @@
     </p>
 
     <div class="actions">
-      <div class="qty">
-        <button type="button" @click="dec">-</button>
-        <span>{{ qty }}</span>
-        <button type="button" @click="inc">+</button>
+      <div class="qty_container qty">
+        <button class="ope" type="button" @click="dec">-</button>
+        <span class="qty_color">{{ qty }}</span>
+        <button class="ope" type="button" @click="inc">+</button>
       </div>
 
       <button class="add" type="button">Add To Cart</button>
@@ -66,6 +66,10 @@ const dec = () => (qty.value = Math.max(1, qty.value - 1))
   border-radius: 999px;
   font-weight: 700;
 }
+.ope {
+  font-weight: bolder;
+  font-size: large;
+}
 .title {
   margin: 10px 0 10px;
   font-size: 22px;
@@ -113,6 +117,7 @@ const dec = () => (qty.value = Math.max(1, qty.value - 1))
   height: 34px;
   cursor: pointer;
 }
+
 .qty span {
   width: 40px;
   text-align: center;
@@ -142,5 +147,8 @@ const dec = () => (qty.value = Math.max(1, qty.value - 1))
   color: #555;
   display: grid;
   gap: 6px;
+}
+.qty_color {
+  color: black;
 }
 </style>
