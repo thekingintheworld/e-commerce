@@ -1,0 +1,199 @@
+{
+  "groups": [
+    { "id": 1, "name": "Milks & Dairies" },
+    { "id": 2, "name": "Coffees & Teas" },
+    { "id": 3, "name": "Pet Foods" },
+    { "id": 4, "name": "Meats" },
+    { "id": 5, "name": "Vegetables" },
+    { "id": 6, "name": "Fruits" }
+  ],
+  "promotions": [
+    { "id": 1, "percent": 10 },
+    { "id": 2, "percent": 17 },
+    { "id": 3, "percent": 25 }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Cake & Milk",
+      "group": "Milks & Dairies",
+      "icon": "/images/category/cake&milk.png",
+      "total": 14
+    },
+    {
+      "id": 2,
+      "name": "Peach",
+      "group": "Fruits",
+      "icon": "/images/category/peach.png",
+      "total": 17
+    },
+    {
+      "id": 3,
+      "name": "Organic Kiwi",
+      "group": "Fruits",
+      "icon": "/images/category/kiwi.png",
+      "total": 21
+    },
+    {
+      "id": 4,
+      "name": "Red Apple",
+      "group": "Fruits",
+      "icon": "/images/category/apple.png",
+      "total": 68
+    },
+    {
+      "id": 5,
+      "name": "Snack",
+      "group": "Pet Foods",
+      "icon": "/images/category/snack.png",
+      "total": 34
+    },
+    {
+      "id": 6,
+      "name": "Black plum",
+      "group": "Fruits",
+      "icon": "/images/category/blackplum.png",
+      "total": 25
+    },
+    {
+      "id": 7,
+      "name": "Vegetables",
+      "group": "Vegetables",
+      "icon": "/images/category/vegetables.png",
+      "total": 65
+    },
+    {
+      "id": 8,
+      "name": "Headphone",
+      "group": "Coffees & Teas",
+      "icon": "/images/category/headphone.png",
+      "total": 33
+    },
+    {
+      "id": 9,
+      "name": "Burger",
+      "group": "Meats",
+      "icon": "/images/category/burger.png",
+      "total": 54
+    },
+    {
+      "id": 10,
+      "name": "Orange",
+      "group": "Fruits",
+      "icon": "/images/category/orange.png",
+      "total": 63
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Fresh Orange",
+      "price": 2.51,
+      "rating": 4,
+      "countSold": 18,
+      "group": "Fruits",
+      "categoryId": 10,
+      "promotionAsPercentage": 17,
+      "image": "/images/category/orange.png"
+    },
+    {
+      "id": 2,
+      "name": "Sweet Corn",
+      "price": 2.51,
+      "rating": 4,
+      "countSold": 14,
+      "group": "Vegetables",
+      "categoryId": 7,
+      "promotionAsPercentage": 0,
+      "image": "/images/category/vegetables.png"
+    },
+    {
+      "id": 3,
+      "name": "Organic Kiwi Pack",
+      "price": 2.51,
+      "rating": 5,
+      "countSold": 22,
+      "group": "Fruits",
+      "categoryId": 3,
+      "promotionAsPercentage": 10,
+      "image": "/images/category/kiwi.png"
+    },
+    {
+      "id": 4,
+      "name": "Red Apple Box",
+      "price": 2.51,
+      "rating": 4,
+      "countSold": 19,
+      "group": "Fruits",
+      "categoryId": 4,
+      "promotionAsPercentage": 0,
+      "image": "/images/category/apple.png"
+    },
+    {
+      "id": 5,
+      "name": "Black Plum Fresh",
+      "price": 2.51,
+      "rating": 4,
+      "countSold": 12,
+      "group": "Fruits",
+      "categoryId": 6,
+      "promotionAsPercentage": 25,
+      "image": "/images/category/blackplum.png"
+    },
+    {
+      "id": 6,
+      "name": "Snack Mix",
+      "price": 2.51,
+      "rating": 4,
+      "countSold": 11,
+      "group": "Pet Foods",
+      "categoryId": 5,
+      "promotionAsPercentage": 0,
+      "image": "/images/category/snack.png"
+    },
+    {
+      "id": 7,
+      "name": "Headphone Special",
+      "price": 2.51,
+      "rating": 4,
+      "countSold": 16,
+      "group": "Coffees & Teas",
+      "categoryId": 8,
+      "promotionAsPercentage": 10,
+      "image": "/images/category/headphone.png"
+    },
+    {
+      "id": 8,
+      "name": "Burger Set",
+      "price": 2.51,
+      "rating": 4,
+      "countSold": 13,
+      "group": "Meats",
+      "categoryId": 9,
+      "promotionAsPercentage": 0,
+      "image": "/images/category/burger.png"
+    },
+    {
+      "id": 9,
+      "name": "Cake & Milk Combo",
+      "price": 2.51,
+      "rating": 5,
+      "countSold": 21,
+      "group": "Milks & Dairies",
+      "categoryId": 1,
+      "promotionAsPercentage": 17,
+      "image": "/images/category/cake&milk.png"
+    },
+    {
+      "id": 10,
+      "name": "Peach Fresh",
+      "price": 2.51,
+      "rating": 4,
+      "countSold": 20,
+      "group": "Fruits",
+      "categoryId": 2,
+      "promotionAsPercentage": 0,
+      "image": "/images/category/peach.png"
+    }
+  ]
+}
