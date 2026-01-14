@@ -64,9 +64,9 @@
     },
     {
       "id": 8,
-      "name": "Headphone",
+      "name": "Mango",
       "group": "Coffees & Teas",
-      "icon": "/images/category/headphone.png",
+      "icon": "/images/category/mango.png",
       "total": 33
     },
     {
@@ -153,14 +153,14 @@
     },
     {
       "id": 7,
-      "name": "Headphone Special",
+      "name": "Mango",
       "price": 2.51,
       "rating": 4,
       "countSold": 16,
       "group": "Coffees & Teas",
       "categoryId": 8,
       "promotionAsPercentage": 10,
-      "image": "/images/category/headphone.png"
+      "image": "/images/category/mango.png"
     },
     {
       "id": 8,
